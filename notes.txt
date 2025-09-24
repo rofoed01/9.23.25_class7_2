@@ -1,0 +1,12 @@
+class 7 - 9/23/25
+
+topic = command line, file management, and GitHub
+
+goal for today = upload sample files from your computer to a GitHub repo, using Git Bash (Windows) or Terminal (Mac/Linux)
+
+
+notes:
+- no 3+ week access to Cali, if you don't understand the command line, file management, and GitHub
+- no command line, file management, or GitHub, no cloud money
+- no cloud money, no passport
+- no passport, keshia will meet you at the back of publix with some burnt chicken wings (flats, drums, and ends) and ranch with weave hair in it
